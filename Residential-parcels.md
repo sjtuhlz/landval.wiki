@@ -1,5 +1,7 @@
 
 ## Market Value
+
+
 * Question: Estimated the market value of any residential property at any given year.
 
 * Data: County assessment records with latest sales price and transaction date and latest assessment value for each parcel (with substantial percentage of missing/erroneous data). 
@@ -21,10 +23,6 @@ Trade-off between data quality and the theoretical reasonableness of a variable.
 
 
 
-
-* Key assumptions: 
-
-
 * Results:
 
 Value per sq.ft of single-family houses
@@ -39,7 +37,19 @@ Value per sq.ft of multi-family houses
 * Question: Estimated rent-to-price ratio for major residential type, based on which imputed market rent for each residential parcel.
 
 * Data: Census data on the self-reported value of owner-occupied housing units, the rents on rental housing units.
+
+* Method: Rent-to-Price ratio 
+
+`rvs = (ros * pos + rrs * (1 - pos)) / (zeta * vos * pos + zeta * vrs`i' * (1 - pos))`
+
 * Assumptions: 
+
+1. Ros / Vos = Rom / Vom 
+2. Rrs / Vrs = Rrm / Vrm
+3. Rrs / Ros = 0.5
+4. Vrs / Vos = 0.6 
+
+* Results:
 
 Rent per Sq.ft of single-family houses
 ![Rent per Sq.ft of single-family houses](https://dl.dropboxusercontent.com/u/12996791/sample%20code%20and%20writeup/Jan_2012/rsq_mz_single.jpg)
