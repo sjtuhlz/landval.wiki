@@ -4,9 +4,25 @@
 
 * Data: County assessment records with latest sales price and transaction date and latest assessment value for each parcel (with substantial percentage of missing/erroneous data). 
 
-* Method: A regression model of logarithm of sales price against logarithm of lot size, logarithm floor area, land use type, accessibility measures, age, city fixed effect, and year fixed effect
+* Method: 
+
+(1) For the sample without missing data, estimate a regression model of logarithm of sales price against logarithm of lot size, logarithm  of floor area, land use type, accessibility measures, city fixed effects, and year fixed effects; Then use the regression results to estimate the market value of any land/property parcel at any year.   
 
 `xtreg lnp lnf lnl fsub cbd fwy ocean i.saleyr i.lu_08 if insample & !missing(saleyr), fe`
+
+(2) Variable selection: Sales price or Assessed value?
+
+Trade-off between data quality and the theoretical reasonableness of a variable. Sales price is a more reliable indicator of the market value of a property, but is more likely to be missing.
+
+(3) Model selection: Run one model for each County? Or a big model for all Counties?
+
+
+(4) Spatial correlation
+
+
+
+
+* Key assumptions: 
 
 
 * Results:
