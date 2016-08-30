@@ -18,5 +18,5 @@ Estimated rent-to-price ratio for major residential type, based on which imputed
 ![Rent per Sq.ft of single-family houses](https://dl.dropboxusercontent.com/u/12996791/sample%20code%20and%20writeup/Jan_2012/rsq_mz_single.jpg)
 
 ![Rent per Sq.ft of multi-family houses]
-https://dl.dropboxusercontent.com/u/12996791/sample%20code%20and%20writeup/Jan_2012/rsq_mz_multi.jpg
+(https://dl.dropboxusercontent.com/u/12996791/sample%20code%20and%20writeup/Jan_2012/rsq_mz_multi.jpg)
 
