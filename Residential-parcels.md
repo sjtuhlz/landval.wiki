@@ -4,10 +4,9 @@
 
 * Data: County assessment records with latest sales price and transaction date and latest assessment value for each parcel (with substantial percentage of missing/erroneous data). 
 
-* Method: A regression model of sales price against land use type, accessibility measures, age, city fixed effect, year fixed effect
+* Method: A regression model of logarithm of sales price against logarithm of lot size, logarithm floor area, land use type, accessibility measures, age, city fixed effect, and year fixed effect
 
 `xtreg lnp lnf lnl fsub cbd fwy ocean i.saleyr i.lu_08 if insample & !missing(saleyr), fe`
-
 
 
 * Results:
