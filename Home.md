@@ -1,0 +1,1 @@
+Estimate the rent and value of land and properties in Southern California
