@@ -1,6 +1,3 @@
-# 
-
-# Residential parcels
 
 ## Market Value
 Estimated the market value of any residential property at any given year.
