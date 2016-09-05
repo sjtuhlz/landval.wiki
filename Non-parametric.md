@@ -10,6 +10,7 @@ The non-parametric estimation results indicate that:
 * The effects of _cbd_ on housing price is interesting: within around 65 miles of radius from the CBD, prices drop as houses locate further from the CBD. However, outside of the 65-mile radius, the trend reverses. It suggests the metropolitan area may have more than one centers. 
 
 
+
 Notations: 
 * lgp: natural log of sales price of a house
 * lgf: natural log of floor area
