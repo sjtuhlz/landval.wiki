@@ -7,7 +7,7 @@ Non-parametric estimation method stands out most compared to parametric methods 
 The non-parametric estimation results indicate that:
 
 * The effects of _fsub_ and _fwy_ on housing price can be modeled well by a log-linear model: lgp ~ fsub + fwy
-* The effects of _cbd_ on housing price is interesting: within around 65 miles of radius from the CBD, prices drop as houses locate further from the CBD. However, outside of the 65-mile radius, the trend reverses. It suggests the metropolitan area could have more than one centers. 
+* The effects of _cbd_ on housing price is interesting: within around 65 miles of radius from the CBD, prices drop as houses locate further from the CBD. However, outside of the 65-mile radius, the trend reverses. It suggests the metropolitan area may have more than one centers. 
 
 
 Notations: 
